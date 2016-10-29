@@ -9,7 +9,7 @@ Priority | [number]
 **Owner** | [Owner]
 
 #### Description
-[Description]
+As a(n) [entity] I would like [description of feature]
 
 #### Acceptance Criteria
 [Acceptance Criteria]
@@ -23,7 +23,7 @@ Priority | [number]
 **Owner** | [Owner]
 
 #### Description
-[Description]
+As a(n) [entity] I would like [description of feature]
 
 #### Acceptance Criteria
 [Acceptance Criteria]
