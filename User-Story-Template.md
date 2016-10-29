@@ -3,8 +3,8 @@ The template for creating user stories is below. In addition to the included inf
 
 ***
 :--- | --- 
-**Story Points** | [number] 
-**Owner** | [Owner]
+**Story Points** | [number]
+**Owner** | [name]
 
 #### Description
 As a(n) [entity] I would like [description of feature]
