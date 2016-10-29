@@ -15,8 +15,8 @@ As a(n) [entity] I would like [description of feature]
 ***
 ```
 :--- | --- 
-**Story Points** | [number] 
-**Owner** | [Owner]
+**Story Points** | [number]
+**Owner** | [name]
 
 #### Description
 As a(n) [entity] I would like [description of feature]
