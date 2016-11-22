@@ -29,3 +29,7 @@ Install it:
 Then add it to the environment requirements:
 
     $ pip freeze > requirements.txt
+
+## To deactivate the virtual environment (When you are done working):
+
+    $ deactivate
