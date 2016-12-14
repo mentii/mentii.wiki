@@ -13,7 +13,7 @@ A rough summary is:
     java -Djava.library.path=./DynamoDBLocal_lib -jar DynamoDBLocal.jar -sharedDb
     ```
 
-4. After running the local DB create the users table. 
+4. After running the local DB create the users table.
   1. Go to localhost:8000/shell
   2. Enter the following javascript in the shell:
   ```javascript
@@ -41,6 +41,12 @@ dynamodb.createTable(params, function(err, data) {
     else ppJson(data); // successful response
 
 });
+```
+Alternatively, through bash:
+```
+#!/bin/bash
+
+aws dynamodb create-table --table-name users --attribute-definitions AttributeName=email,AttributeType=S --key-schema AttributeName=email,KeyType=HASH --provisioned-throughput ReadCapacityUnits=1,WriteCapacityUnits=1
 ```
 
 Congrats! The local database is up and running and you can use it for your development! 
