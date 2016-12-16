@@ -9,6 +9,8 @@ Along with the standard json payload, each api endpoint should have a meaningful
 - 4XX indicates an error the user or client made
 - 5XX indicates an error the server made
 
+Please visit this [tutorial](http://www.restapitutorial.com/httpstatuscodes.html) for more information about picking a correct status code for different situations.
+
 ## Basic Format
 ```
 {
