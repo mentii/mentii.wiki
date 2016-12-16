@@ -1,7 +1,18 @@
-# Basic Format
+# Standard Response
+Every response made by the server to the client should include a meaningful response status code, a json package, and a correct mime-type.
+
+## Response Codes
+Along with the standard json payload, each api endpoint should have a meaningful HTTP response code. In general 200 should be reserved for successful calls only, 404 should mean a resource was not found, and 500 means an error occurred.
+
+### Guidelines
+- 2XX indicates a success
+- 4XX indicates an error the user or client made
+- 5XX indicates an error the server made
+
+## Basic Format
 ```
 {
-  "data": {
+  "payload": {
     // End point specific data that will be sent on success
   }
   "errors": [
@@ -19,11 +30,3 @@
   ]
 }
 ```
-
-# Response Codes
-Along with the standard json payload, each api endpoint should have a meaningful HTTP response code. In general 200 should be reserved for successful calls only, 404 should mean a resource was not found, and 500 means an error occurred.
-
-### Guidelines
-- 2XX indicates a success
-- 4XX indicates an error the user or client made
-- 5XX indicates an error the server made
