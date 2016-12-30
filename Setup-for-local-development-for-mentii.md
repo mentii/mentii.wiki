@@ -1,3 +1,5 @@
+WOW i hate this markdown, jon plz fix
+
 So from a fresh install of Ubuntu, this appears to be what is required to get mentii setup for local development (as of 12/30/2016).
 
 1. Clone the mentii and LocalDB repos (I put it in ~/git)  
