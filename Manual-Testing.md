@@ -2,6 +2,7 @@ General Procedure for Testing Mentii:
 
 1. Register for an account 
    - Use an invalid email 
+   - Use an email which is already active in the system
    - Use an invalid password
    - Use a valid email and password
 2. Click link in email 
