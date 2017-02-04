@@ -23,6 +23,7 @@
 
 4. View public classes 
 5. Create a class 
+   - Confirm that you can create a class with and without the optional fields
    - Confirm that the class that is created is shown in the public class list
 
 ### ADMIN
