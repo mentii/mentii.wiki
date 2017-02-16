@@ -12,6 +12,9 @@
 - We have decided on mathsteps for problem handling
 - Created a tool to scrape the project board on github to keep track of agile metrics
 
+
+***
+
 ## Sprint 5
 ###For Users:
 - User can see list of public classes to join
@@ -23,6 +26,9 @@
 - Utility file for interfacing with DynamoDB
 - Auto population of data into local DB for faster functional testing
 
+
+***
+
 ## Sprint 4
 ###For Users:
 - System feedback to user when Frontend is loading or waiting
@@ -31,6 +37,9 @@
 ###For Developers:
 - DB is cleaned on build and deploy
 - Logging for debugging of system
+
+
+***
 
 ## Sprint 3
 ###For Users:
@@ -41,6 +50,9 @@
 - Standard JSON response format established
 - Abstraction of API calls with Angular Services
 
+
+***
+
 ## Sprint 2
 ###For Users:
 - User can register for an account
@@ -48,6 +60,9 @@
 
 ###For Developers:
 - None
+
+
+***
 
 ## Sprint 1
 ###For Users:
