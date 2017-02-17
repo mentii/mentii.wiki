@@ -24,7 +24,8 @@
 1. Review code changes for any style or syntactic errors
 2. Test code locally
 3. Test code on staging
-4. Add acceptance notes, rejection reasons or comments
+4. Ensure that pull request satisfies the acceptance criteria for the related issue
+5. Add acceptance notes, rejection reasons or comments
 
 # Merge Pull Request
 In order to merge your pull request, one of the following cases needs to occur:
