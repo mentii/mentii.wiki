@@ -3,6 +3,23 @@
 2. Add all other members as reviewers
 3. Add your pull request to the current sprint milestone
 
+### Template
+```
+[Description of PR and what it does]
+
+**Significant Changes**
+1. [change 1]
+2. [change 2]
+3. [...]
+
+**How to Test**
+1. [step 1]
+2. [...]
+
+**Notes**
+[notes]
+```
+
 # Review Pull Request
 1. Review code changes for any style or syntactic errors
 2. Test code locally
