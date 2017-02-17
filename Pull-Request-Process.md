@@ -14,3 +14,8 @@ In order to merge your pull request, one of the following cases needs to occur:
 
 1. Three acceptances have happened and three days (72 hours from creation) have passed with no rejections
 2. A rejection has occurred by one or more reviewers, rejection reason has been addressed and all four reviewers have accepted the changes
+
+# After Merge
+1. Move related issue to the Done column on the board
+2. Mark related issue as closed and merged
+3. Delete branch
