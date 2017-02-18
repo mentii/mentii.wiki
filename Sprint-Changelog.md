@@ -1,4 +1,26 @@
 # Changelog
+## Sprint 7
+###For Users:
+- Users will see a new error when registering for an account that will not disclose if the email is already in the system
+- The cursor when hovering over the logout link has been updated for better usability
+- Users will see a new error when logging into mentii when authentication fails due to bad username/password combo
+- User will be able to see details on classes
+- Teachers will be able to see a list of students in their class
+
+###For Developers:
+- Logging has been improved for authentication
+- New staging and prod environments have been created to be identical and running python 2.7
+- Build script has been modified to handle building to prod and staging
+- Build script has been modified to track versions better and will show version when building in slack and on the tarball
+- `version` command has been added to the servers to quickly determine the deployed version of the app
+- Design document was created
+- Mathsteps has been integrated
+- Codeclimate has been integrated to help improve code quality
+- Wiki pages were created for manual testing and pull request processes
+
+
+***
+
 ## Sprint 6
 ###For Users:
 - Allowed teachers to view classes that they are teaching
