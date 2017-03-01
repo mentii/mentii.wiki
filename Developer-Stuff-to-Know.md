@@ -1,8 +1,10 @@
-Sample users:  
+admin@mentii.me is always put into the system during deploys unless the '--no-database' flag is passed
+
+Sample Data users:  
 Sample 1 is a student  
-sampleUser1@mentii.me  
-password  
+student@mentii.me  
+password
   
 Sample 2 is a teacher  
-sampleUser2@mentii.me  
+teacher@mentii.me  
 password
