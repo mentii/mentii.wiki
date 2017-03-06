@@ -1,4 +1,20 @@
 # Changelog
+## Sprint 8
+###For Users:
+- App version, MIT license, and link to repo is displayed in footer
+- "* Required" added to all required form fields
+- Display of problem and steps
+- "Failed to load classes" toast is removed when loading app with expired auth token
+- HTML email sent to users after registration with activation link reflecting environment from which it was sent.
+- Activation page for users to go to after clicking activation link
+
+###For Developers:
+- Class list component made to display list of classes for different users
+- Deployment does not delete logs
+- Refactor getUserByEmail() to have single return
+
+***
+
 ## Sprint 7
 ###For Users:
 - Users will see a new error when registering for an account that will not disclose if the email is already in the system
