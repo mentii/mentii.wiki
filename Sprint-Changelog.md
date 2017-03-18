@@ -1,6 +1,14 @@
 # Changelog
+## Sprint 9
+### For Users:
+- Ability to go back to class details page after completing a problem
+### For Developers:
+- Python decorator added to handle OPTIONS requests
+
+***
+
 ## Sprint 8
-###For Users:
+### For Users:
 - App version, MIT license, and link to repo is displayed in footer
 - "* Required" added to all required form fields
 - Display of problem and steps
@@ -8,7 +16,7 @@
 - HTML email sent to users after registration with activation link reflecting environment from which it was sent.
 - Activation page for users to go to after clicking activation link
 
-###For Developers:
+### For Developers:
 - Class list component made to display list of classes for different users
 - Deployment does not delete logs
 - Refactor getUserByEmail() to have single return
@@ -16,14 +24,14 @@
 ***
 
 ## Sprint 7
-###For Users:
+### For Users:
 - Users will see a new error when registering for an account that will not disclose if the email is already in the system
 - The cursor when hovering over the logout link has been updated for better usability
 - Users will see a new error when logging into mentii when authentication fails due to bad username/password combo
 - User will be able to see details on classes
 - Teachers will be able to see a list of students in their class
 
-###For Developers:
+### For Developers:
 - Logging has been improved for authentication
 - New staging and prod environments have been created to be identical and running python 2.7
 - Build script has been modified to handle building to prod and staging
@@ -38,14 +46,14 @@
 ***
 
 ## Sprint 6
-###For Users:
+### For Users:
 - Allowed teachers to view classes that they are teaching
 - Gave students the ability to join a public class
 - Gave teachers and admins the ability to create a class
 - Gave admin the ability to change user privileges
 - Clear placeholder text on clicks
 
-###For Developers:
+### For Developers:
 - Dependencies are now locked
 - We have decided on mathsteps for problem handling
 - Created a tool to scrape the project board on github to keep track of agile metrics
@@ -54,12 +62,12 @@
 ***
 
 ## Sprint 5
-###For Users:
+### For Users:
 - User can see list of public classes to join
 - User can see list of classes they are members of
 - User can log out of the system
 
-###For Developers:
+### For Developers:
 - PhantomJS for Karma testing
 - Utility file for interfacing with DynamoDB
 - Auto population of data into local DB for faster functional testing
@@ -68,11 +76,11 @@
 ***
 
 ## Sprint 4
-###For Users:
+### For Users:
 - System feedback to user when Frontend is loading or waiting
 - System displays a notification of errors applicable to users (e.g. Unable to sign in with credentials)
 
-###For Developers:
+### For Developers:
 - DB is cleaned on build and deploy
 - Logging for debugging of system
 
@@ -80,10 +88,10 @@
 ***
 
 ## Sprint 3
-###For Users:
+### For Users:
 - User can sign in with registered credentials
 
-###For Developers:
+### For Developers:
 - DB utils
 - Standard JSON response format established
 - Abstraction of API calls with Angular Services
@@ -92,21 +100,21 @@
 ***
 
 ## Sprint 2
-###For Users:
+### For Users:
 - User can register for an account
 - User is sent activation link in email
 
-###For Developers:
+### For Developers:
 - None
 
 
 ***
 
 ## Sprint 1
-###For Users:
+### For Users:
 - None
 
-###For Developers:
+### For Developers:
 - Git tutorial for developers
 - Establishment of development workflow in git
 - Setup of AWS environment
