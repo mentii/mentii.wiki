@@ -1,4 +1,12 @@
 # Changelog
+## Sprint 10
+### For Users:
+- Teacher can remove students from a class
+### For Developers:
+- Group access to staging database on AWS
+
+***
+
 ## Sprint 9
 ### For Users:
 - Ability to go back to class details page after completing a problem
