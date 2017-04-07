@@ -1,9 +1,10 @@
 # Changelog
 ## Sprint 10
 ### For Users:
-- Teacher can remove students from a class
+- Admin can create books in the system
 ### For Developers:
 - Group access to staging database on AWS
+- Books table added to LocalDB and BuildScript
 
 ***
 
