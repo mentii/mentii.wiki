@@ -1,4 +1,3 @@
-# Welcome to the Mentii Wiki
 Please visit the [changelog](https://github.com/mentii/mentii/wiki/Sprint-Changelog) for an overview of what has been completed for the project.
 
 ## Navigation
