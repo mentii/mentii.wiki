@@ -1,5 +1,5 @@
-[System Setup](https://github.com/mentii/mentii/wiki/Welcome#system-setup)
+[System Setup](https://github.com/mentii/mentii/wiki/Home#system-setup)
 
-[Developer Setup](https://github.com/mentii/mentii/wiki/Welcome#developer-setup)
+[Developer Setup](https://github.com/mentii/mentii/wiki/Home#developer-setup)
 
-[Process](https://github.com/mentii/mentii/wiki/Welcome#process)
+[Process](https://github.com/mentii/mentii/wiki/Home#process)
