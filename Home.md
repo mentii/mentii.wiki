@@ -5,7 +5,7 @@ Please visit the [changelog](https://github.com/mentii/mentii/wiki/Sprint-Change
 1. [Installing Mentii on Ubuntu](https://github.com/mentii/mentii/wiki/Local-Development-Setup-for-Ubuntu)
 
 ### Developer Setup
-1. [Python Virtual Environmen](https://github.com/mentii/mentii/wiki/Backend-Python-Virtual-Environment-Guide)
+1. [Python Virtual Environment](https://github.com/mentii/mentii/wiki/Backend-Python-Virtual-Environment-Guide)
 2. [AWS Connection](https://github.com/mentii/mentii/wiki/AWS-Setup)
 3. [Sample Account Information](https://github.com/mentii/mentii/wiki/Developer-Stuff-to-Know)
 4. [JSON Response Template](https://github.com/mentii/mentii/wiki/JSON-Response-Template)
