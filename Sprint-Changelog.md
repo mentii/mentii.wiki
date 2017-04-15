@@ -1,4 +1,21 @@
 # Changelog
+## Sprint 11
+### For Users:
+- Teacher can remove students from a class and student is notified of their removal
+- Student can identify and correct problem steps
+- User can reset their password from signin page
+- Student can get to problems from within a class
+- Problems can be generated from a template
+- Class access code is displayed for teachers
+- Teacher can edit class details
+- Problem bad step limit and color configuration for user testing
+
+### For Developers:
+- Enable production mode on staging
+- Code coverage reports now generated when running tests
+
+***
+
 ## Sprint 10
 ### For Users:
 - Admin can create books in the system
