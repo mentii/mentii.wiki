@@ -1,4 +1,18 @@
 # Changelog
+## Sprint 12
+### For Users:
+- System selects a problem template based on a user's history
+- Join a class by access code
+- Edit class details button added to teacher dashboard
+- Edit class details button moved to teacher panel when viewing class details
+- Substeps when solving problems are selectively shown to be more like an actual user
+- Page scrolls to bottom after each step
+- Problem bad step limit set to 1
+
+### For Developers:
+
+***
+
 ## Sprint 11
 ### For Users:
 - Teacher can remove students from a class and student is notified of their removal
