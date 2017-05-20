@@ -1,4 +1,20 @@
 # Changelog
+## Sprint 13
+### For Users:
+- Teachers can create activities for students to do for their classes
+- _Bug Fix_: Teachers cannot join their own classes as a student
+- _Bug Fix_: Variables are only on the left side of the equation
+- _Bug Fix_: **Remove Student** link has hand cursor instead of pointer
+- _Bug Fix_: **Remove Student** link shortened to an X to handle longer emails in panel
+- _Bug Fix_: User now must join a class before being able to see activities
+- UX improvements and language changes when solving a problem
+- 4 realistic bad step types: drop terms, wrong answer at end, swapping numbers and operators
+
+### For Developers:
+- Project README update
+
+***
+
 ## Sprint 12
 ### For Users:
 - System selects a problem template based on a user's history
