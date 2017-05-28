@@ -1,4 +1,5 @@
 # Changelog
+#5.28.17
 - _Bug Fix_: Teacher is brought back to class details page after creating an activity
 
 ## Sprint 13
