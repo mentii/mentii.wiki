@@ -1,4 +1,6 @@
 # Changelog
+- _Bug Fix_: Teacher is brought back to class details page after creating an activity
+
 ## Sprint 13
 ### For Users:
 - Teachers can create activities for students to do for their classes
